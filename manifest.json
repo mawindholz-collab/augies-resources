@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "updatedAt": "2026-10-17",
+  "updatedAt": "2026-12-07",
   "resources": [
     {
       "id": "strattec",
@@ -66,6 +66,14 @@
       "recordCount": 185,
       "url": "https://raw.githubusercontent.com/mawindholz-collab/augies-resources/main/Clifford_Toyota_Lexus_Proximity_Resource_2026-10-17.json?v=2026-10-17-v1",
       "source": "Clifford's Substack — Toyota & Lexus Proximity Key Reference Guide"
+    },
+    {
+      "id": "vehicleProgrammingProcedures",
+      "name": "Vehicle Technical Information",
+      "version": "2026.12.07.4",
+      "updatedAt": "2026-12-07",
+      "recordCount": 2,
+      "url": "https://raw.githubusercontent.com/mawindholz-collab/augies-resources/main/vehicleProgrammingProcedures.json?v=2026.12.07.4"
     }
   ]
 }
