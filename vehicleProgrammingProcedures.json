@@ -1,0 +1,92 @@
+{
+  "id": "vehicleProgrammingProcedures",
+  "name": "Vehicle Technical Information",
+  "version": "2026.12.07.4",
+  "updatedAt": "2026-12-07",
+  "source": "Augies vehicle reference / KeylessRide / user-supplied web summary",
+  "records": [
+    {
+      "id": "keylessride-617-mercury-villager-2001",
+      "yearText": "2001",
+      "startYear": 2001,
+      "endYear": 2001,
+      "make": "Mercury",
+      "model": "Villager",
+      "category": "remote_keyless_entry",
+      "description": "Remote keyless entry — On-board programming",
+      "procedureId": "617",
+      "existingRemotesRequired": 0,
+      "requirements": "Identify the ACC position on the ignition and have every remote to be retained present. Use a working ignition key and compatible transmitters.",
+      "warning": "IMPORTANT: All previously stored transmitter codes are erased. Every existing remote that is to remain functional must be programmed during this session, or all transmitters will need to be programmed again.",
+      "steps": [
+        "Close all doors and lock them using the driver-side power lock/unlock switch.",
+        "Insert and completely remove the ignition key more than six times within 10 seconds, approximately once per second.",
+        "Insert the ignition key and turn it to Accessories (ACC).",
+        "Within 5 seconds, press any button on the remote ONCE. The side marker/tail/license lamps flash twice on success. Pressing more than once causes the procedure to fail.",
+        "For each additional remote, including existing remotes, unlock and then lock all doors with the driver-side power lock/unlock switch. Within 5 seconds, press any button on the next remote. The lamps flash twice on success. Repeat for every remaining remote.",
+        "Turn the ignition OFF, remove the key, unlock the doors using the driver-side power lock/unlock switch and open the driver-side door.",
+        "Test every transmitter for function."
+      ],
+      "source": "KeylessRide — On-Board Programming (617), user-supplied screenshot",
+      "sourceReviewedOn": "2026-12-07",
+      "verification": "Source reviewed; not independently vehicle-tested.",
+      "searchTerms": "keylessride 617 remote keyless entry RKE OBP on board programming"
+    },
+    {
+      "id": "mercury-villager-2001-alarm-anti-theft-info",
+      "yearText": "2001",
+      "startYear": 2001,
+      "endYear": 2001,
+      "make": "Mercury",
+      "model": "Villager",
+      "category": "alarm_anti_theft",
+      "description": "Normal factory alarm disarming using an authorized remote or physical key.",
+      "requirements": "Confirm the vehicle has the factory alarm and use the customer’s authorized key or programmed remote.",
+      "warning": "SOURCE NOT INDEPENDENTLY VERIFIED: User-supplied search summary, not factory service documentation.",
+      "steps": [],
+      "source": "User-supplied Google/AI search summary screenshot for '2001 mercury villager alarm'",
+      "sourceReviewedOn": "2026-12-07",
+      "verification": "Added at user request; not independently verified and not vehicle-tested.",
+      "searchTerms": "alarm anti theft security disarm unlock remote key fob physical key GEM generic electronics module door ajar aftermarket",
+      "notes": "DISARMING THE FACTORY ALARM\n• Key fob: Press UNLOCK on the programmed remote keyless entry transmitter.\n• Physical key: Insert the authorized key into the driver’s door lock and turn to UNLOCK.\n\nTROUBLESHOOTING PERSISTENT ALARMS\n• Door-ajar switch or latch: Investigate intermittent door-ajar signals, particularly if interior lights and the alarm activate together.\n• GEM: The supplied summary reports integration with the Generic Electronics Module. Confirm using applicable service information.\n• Aftermarket systems: Verify whether the alarm is factory or aftermarket before diagnosis. Lamp behavior alone does not establish system type.\n\nSOURCE AND VERIFICATION\nThese normal disarming methods are reported in the supplied search summary. Consult the owner’s manual or factory service information for other reset procedures.",
+      "title": "Factory Alarm — Disarming and Troubleshooting"
+    }
+  ],
+  "categories": {
+    "remote_keyless_entry": {
+      "label": "Remote keyless entry programming",
+      "heading": "REMOTE ONLY — not immobilizer/key programming.",
+      "actionLabel": "View programming procedure"
+    },
+    "immobilizer": {
+      "label": "Immobilizer programming",
+      "heading": "IMMOBILIZER PROGRAMMING",
+      "actionLabel": "View programming procedure"
+    },
+    "alarm_anti_theft": {
+      "label": "Alarm / anti-theft information",
+      "actionLabel": "View alarm / anti-theft info"
+    },
+    "key_cutting": {
+      "label": "Key Cutting Information"
+    },
+    "ignition_door_locks": {
+      "label": "Ignition and Door Lock Information"
+    },
+    "module_locations": {
+      "label": "Module Locations"
+    },
+    "troubleshooting": {
+      "label": "Vehicle-Specific Troubleshooting"
+    },
+    "technical_service_bulletins": {
+      "label": "Technical Service Bulletins"
+    },
+    "special_tools": {
+      "label": "Special Tools and Equipment"
+    },
+    "technician_tips": {
+      "label": "Technician Tips"
+    }
+  }
+}
